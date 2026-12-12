@@ -1,0 +1,11 @@
+{
+  "event_type": "Slot Selected",
+  "required": {
+    "venue_id": "string",
+    "player_count": "integer",
+    "is_weekend": "boolean"
+  },
+  "optional": {
+    "source": "string"
+  }
+}

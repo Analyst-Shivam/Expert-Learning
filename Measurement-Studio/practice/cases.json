@@ -1,0 +1,309 @@
+[
+  {
+    "id": "A1",
+    "spec": {
+      "event_type": "Venue Searched",
+      "required": {
+        "city": "string",
+        "results": "integer"
+      },
+      "optional": {
+        "surface": "string"
+      }
+    },
+    "event": {
+      "event_type": "Venue Searched",
+      "event_properties": {
+        "city": "Kalyan",
+        "results": 0
+      }
+    }
+  },
+  {
+    "id": "A2",
+    "spec": {
+      "event_type": "Venue Searched",
+      "required": {
+        "city": "string",
+        "results": "integer"
+      },
+      "optional": {
+        "surface": "string"
+      }
+    },
+    "event": {
+      "event_type": "Venue Searched",
+      "event_properties": {
+        "city": "Kalyan",
+        "results": false
+      }
+    }
+  },
+  {
+    "id": "A3",
+    "spec": {
+      "event_type": "Venue Searched",
+      "required": {
+        "city": "string",
+        "results": "integer"
+      },
+      "optional": {
+        "surface": "string"
+      }
+    },
+    "event": {
+      "event_type": "Venue Searched",
+      "event_properties": {
+        "city": "Kalyan",
+        "results": 3,
+        "sort": "price"
+      }
+    }
+  },
+  {
+    "id": "B1",
+    "spec": {
+      "event_type": "Venue Saved",
+      "required": {
+        "venue_id": "string",
+        "saved": "boolean"
+      },
+      "optional": {
+        "position": "integer"
+      }
+    },
+    "event": {
+      "event_type": "Venue Saved",
+      "event_properties": {
+        "venue_id": "V02",
+        "saved": null
+      }
+    }
+  },
+  {
+    "id": "B2",
+    "spec": {
+      "event_type": "Venue Saved",
+      "required": {
+        "venue_id": "string",
+        "saved": "boolean"
+      },
+      "optional": {
+        "position": "integer"
+      }
+    },
+    "event": {
+      "event_type": "Venue Saved",
+      "event_properties": {
+        "venue_id": "V02",
+        "saved": false
+      }
+    }
+  },
+  {
+    "id": "B3",
+    "spec": {
+      "event_type": "Venue Saved",
+      "required": {
+        "venue_id": "string",
+        "saved": "boolean"
+      },
+      "optional": {
+        "position": "integer"
+      }
+    },
+    "event": {
+      "event_type": "venue saved",
+      "event_properties": {
+        "venue_id": "V02",
+        "saved": true
+      }
+    }
+  },
+  {
+    "id": "C1",
+    "spec": {
+      "event_type": "Invite Sent",
+      "required": {
+        "team_size": "integer",
+        "channel": "string"
+      },
+      "optional": {
+        "is_captain": "boolean"
+      }
+    },
+    "event": {
+      "event_type": "Invite Sent",
+      "event_properties": {
+        "team_size": "5",
+        "is_captain": false
+      }
+    }
+  },
+  {
+    "id": "C2",
+    "spec": {
+      "event_type": "Invite Sent",
+      "required": {
+        "team_size": "integer",
+        "channel": "string"
+      },
+      "optional": {
+        "is_captain": "boolean"
+      }
+    },
+    "event": {
+      "event_type": "Invite Sent",
+      "event_properties": {
+        "team_size": 5,
+        "channel": "link",
+        "invite_style": "short"
+      }
+    }
+  },
+  {
+    "id": "C3",
+    "spec": {
+      "event_type": "Invite Sent",
+      "required": {
+        "team_size": "integer",
+        "channel": "string"
+      },
+      "optional": {
+        "is_captain": "boolean"
+      }
+    },
+    "event": {
+      "event_type": "Invite Sent",
+      "event_properties": {
+        "team_size": 5,
+        "channel": "link",
+        "is_captain": true
+      }
+    }
+  },
+  {
+    "id": "D1",
+    "spec": {
+      "event_type": "Booking Confirmed",
+      "required": {
+        "amount": "number",
+        "currency": "string"
+      },
+      "optional": {
+        "coupon": "string"
+      }
+    },
+    "event": {
+      "event_type": "Booking Confirmed",
+      "event_properties": {
+        "amount": 850.5,
+        "currency": "INR"
+      }
+    }
+  },
+  {
+    "id": "D2",
+    "spec": {
+      "event_type": "Booking Confirmed",
+      "required": {
+        "amount": "number",
+        "currency": "string"
+      },
+      "optional": {
+        "coupon": "string"
+      }
+    },
+    "event": {
+      "event_type": "Booking Confirmed",
+      "event_properties": {
+        "amount": "850.5",
+        "curr": "INR"
+      }
+    }
+  },
+  {
+    "id": "D3",
+    "spec": {
+      "event_type": "Booking Confirmed",
+      "required": {
+        "amount": "number",
+        "currency": "string"
+      },
+      "optional": {
+        "coupon": "string"
+      }
+    },
+    "event": {
+      "event_type": "Booking Confirmed",
+      "event_properties": {
+        "amount": 850,
+        "currency": "INR",
+        "coupon": 2026
+      }
+    }
+  },
+  {
+    "id": "E1",
+    "spec": {
+      "event_type": "Booking Cancelled",
+      "required": {
+        "reason": "string",
+        "refunded": "boolean"
+      },
+      "optional": {
+        "fee": "number"
+      }
+    },
+    "event": {
+      "event_type": "Booking Cancelled",
+      "event_properties": {
+        "reason": "rain",
+        "refunded": "false"
+      }
+    }
+  },
+  {
+    "id": "E2",
+    "spec": {
+      "event_type": "Booking Cancelled",
+      "required": {
+        "reason": "string",
+        "refunded": "boolean"
+      },
+      "optional": {
+        "fee": "number"
+      }
+    },
+    "event": {
+      "event_type": "Booking Cancelled",
+      "event_properties": {
+        "reason": "rain",
+        "refunded": true,
+        "fee": 0
+      }
+    }
+  },
+  {
+    "id": "E3",
+    "spec": {
+      "event_type": "Booking Cancelled",
+      "required": {
+        "reason": "string",
+        "refunded": "boolean"
+      },
+      "optional": {
+        "fee": "number"
+      }
+    },
+    "event": {
+      "event_type": "Booking Cancelled",
+      "event_properties": {
+        "reason": "rain",
+        "refunded": false,
+        "fee": 0,
+        "experiment": "A"
+      }
+    }
+  }
+]

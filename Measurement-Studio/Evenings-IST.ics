@@ -1,0 +1,278 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Measurement Studio//Practice//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Measurement Studio
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:ms-practice-2026-12-14-20h45@local.invalid
+DTSTAMP:20261212T203100Z
+DTSTART:20261214T151500Z
+DTEND:20261214T160500Z
+SUMMARY:Studio 01 - Read one event
+DESCRIPTION:Predict the result of the example below. Run the broken and co
+ rrected examples separately. Trace each mismatch back to its JSON path. S
+ ave one developer note with expected\, observed and how to retest.\n\nIf 
+ work runs late\, do one ten-minute exercise. Log evidence and stop.
+CLASS:PRIVATE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-practice-2026-12-15-20h45@local.invalid
+DTSTAMP:20261212T203100Z
+DTSTART:20261215T151500Z
+DTEND:20261215T160500Z
+SUMMARY:Studio 02 - Write your first tests
+DESCRIPTION:Open first_test.py. Compare player_count set to 0 and to the s
+ tring "0". Write two assertions before running them. Explain why passing 
+ a type check cannot prove a valid team size.\n\nIf work runs late\, do on
+ e ten-minute exercise. Log evidence and stop.
+CLASS:PRIVATE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-practice-2026-12-16-20h45@local.invalid
+DTSTAMP:20261212T203100Z
+DTSTART:20261216T151500Z
+DTEND:20261216T160500Z
+SUMMARY:Studio 03 - Handle missing data
+DESCRIPTION:Make three copies of a valid event. Remove source\, set it to 
+ null\, then set it to an empty string. Predict each outcome and write a t
+ est for each. Write down which behaviour is a business decision.\n\nIf wo
+ rk runs late\, do one ten-minute exercise. Log evidence and stop.
+CLASS:PRIVATE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-practice-2026-12-17-20h45@local.invalid
+DTSTAMP:20261212T203100Z
+DTSTART:20261217T151500Z
+DTEND:20261217T160500Z
+SUMMARY:Studio 04 - Choose a new rule
+DESCRIPTION:Design an optional minimum for integer properties. Use a separ
+ ate spec copy with minimums set to {"player_count": 1}. Define expected o
+ utcomes for 0\, 1\, false and "5". Write the failing tests first.\n\nIf w
+ ork runs late\, do one ten-minute exercise. Log evidence and stop.
+CLASS:PRIVATE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-practice-2026-12-18-20h45@local.invalid
+DTSTAMP:20261212T203100Z
+DTSTART:20261218T151500Z
+DTEND:20261218T160500Z
+SUMMARY:Studio 05 - Implement the minimum
+DESCRIPTION:Accept that one extra spec key\, reject unknown targets\, and 
+ check the minimum only after a valid integer type. Test the boundary and 
+ rerun the baseline. Explain your change without looking at the code.\n\nI
+ f work runs late\, do one ten-minute exercise. Log evidence and stop.
+CLASS:PRIVATE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-practice-2026-12-21-20h45@local.invalid
+DTSTAMP:20261212T203100Z
+DTSTART:20261221T151500Z
+DTEND:20261221T160500Z
+SUMMARY:Studio 06 - Measure the starting point
+DESCRIPTION:Use practice/cases.json. Manually label all 15 records in grou
+ ps A to E. Time each group through a short report. Compare your calls wit
+ h the key only afterwards. Record errors honestly.\n\nIf work runs late\,
+  do one ten-minute exercise. Log evidence and stop.
+CLASS:PRIVATE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-practice-2026-12-22-20h45@local.invalid
+DTSTAMP:20261212T203100Z
+DTSTART:20261222T151500Z
+DTEND:20261222T160500Z
+SUMMARY:Studio 07 - Validate a batch
+DESCRIPTION:Write a loop that returns one status per case ID using check()
+ . Keep the input order. Start with group A. A malformed entry must be rep
+ orted as INPUT ERROR without losing its neighbours.\n\nIf work runs late\
+ , do one ten-minute exercise. Log evidence and stop.
+CLASS:PRIVATE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-practice-2026-12-23-20h45@local.invalid
+DTSTAMP:20261212T203100Z
+DTSTART:20261223T151500Z
+DTEND:20261223T160500Z
+SUMMARY:Studio 08 - Summarise with SQL
+DESCRIPTION:Use Python sqlite3 in memory. Insert case ID and status for ea
+ ch result using parameterised SQL. Write a GROUP BY query for counts by s
+ tatus. Reconcile the counts to the input length and compare with grade.py
+ .\n\nIf work runs late\, do one ten-minute exercise. Log evidence and sto
+ p.
+CLASS:PRIVATE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-practice-2026-12-24-20h45@local.invalid
+DTSTAMP:20261212T203100Z
+DTSTART:20261224T151500Z
+DTEND:20261224T160500Z
+SUMMARY:Studio 09 - Report a retest
+DESCRIPTION:Match an earlier and a later result by case ID and expected ev
+ ent. Compare sets of field and issue pairs. Show resolved\, new and still
+  open. Test a case where one defect is fixed and a different one appears.
+ \n\nIf work runs late\, do one ten-minute exercise. Log evidence and stop
+ .
+CLASS:PRIVATE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-practice-2026-12-28-20h45@local.invalid
+DTSTAMP:20261212T203100Z
+DTSTART:20261228T151500Z
+DTEND:20261228T160500Z
+SUMMARY:Studio 10 - Define the input table
+DESCRIPTION:Create one synthetic PowerPoint slide with the table below or 
+ copy the rows into a list of lists. Write one row-to-spec converter. Reje
+ ct a duplicate field or unknown type. Keep the slide and row numbers as s
+ eparate evidence.\n\nIf work runs late\, do one ten-minute exercise. Log 
+ evidence and stop.
+CLASS:PRIVATE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-practice-2026-12-29-20h45@local.invalid
+DTSTAMP:20261212T203100Z
+DTSTART:20261229T151500Z
+DTEND:20261229T160500Z
+SUMMARY:Studio 11 - Try one PowerPoint import
+DESCRIPTION:With python-pptx in an isolated environment\, read a single na
+ tive table and pass its rows to the converter. If there is no table\, ask
+  for review. If setup takes more than 15 minutes\, keep the manual table 
+ adapter and move on.\n\nIf work runs late\, do one ten-minute exercise. L
+ og evidence and stop.
+CLASS:PRIVATE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-practice-2026-12-30-20h45@local.invalid
+DTSTAMP:20261212T203100Z
+DTSTART:20261230T151500Z
+DTEND:20261230T160500Z
+SUMMARY:Studio 12 - Make the result readable
+DESCRIPTION:Render a short report from structured findings. Include case\,
+  status\, field\, expected\, observed and retest action. Include one sent
+ ence on scope. Avoid raw values. Ask a reader to name the next action.\n\
+ nIf work runs late\, do one ten-minute exercise. Log evidence and stop.
+CLASS:PRIVATE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-practice-2026-12-31-20h45@local.invalid
+DTSTAMP:20261212T203100Z
+DTSTART:20261231T151500Z
+DTEND:20261231T160500Z
+SUMMARY:Studio 13 - Export a review slide
+DESCRIPTION:Use python-pptx to write one editable results slide for one sy
+ nthetic event. Reopen it and compare every row to the checker. Use a seco
+ nd slide or flag overflow if rows do not fit. Keep the text report as a f
+ allback.\n\nIf work runs late\, do one ten-minute exercise. Log evidence 
+ and stop.
+CLASS:PRIVATE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-practice-2027-01-04-20h45@local.invalid
+DTSTAMP:20261212T203100Z
+DTSTART:20270104T151500Z
+DTEND:20270104T160500Z
+SUMMARY:Studio 14 - Define a local API
+DESCRIPTION:Sketch a POST /validate request with spec and event objects an
+ d a response with status and findings. Implement a local function accepti
+ ng that JSON. Distinguish malformed input from a valid request that found
+  defects. No hosted service is required.\n\nIf work runs late\, do one te
+ n-minute exercise. Log evidence and stop.
+CLASS:PRIVATE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-practice-2027-01-05-20h45@local.invalid
+DTSTAMP:20261212T203100Z
+DTSTART:20270105T151500Z
+DTEND:20270105T160500Z
+SUMMARY:Studio 15 - Offer a paste workflow
+DESCRIPTION:Choose one input method. Use Streamlit locally with two text a
+ reas and one Validate button\, or pipe JSON to the existing CLI with --ev
+ ent -. Display useful parse errors. Keep the rules inside check().\n\nIf 
+ work runs late\, do one ten-minute exercise. Log evidence and stop.
+CLASS:PRIVATE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-practice-2027-01-06-20h45@local.invalid
+DTSTAMP:20261212T203100Z
+DTSTART:20270106T151500Z
+DTEND:20270106T160500Z
+SUMMARY:Studio 16 - Evaluate AI on a narrow task
+DESCRIPTION:Use five synthetic findings. Give ChatGPT only the structured 
+ results and ask for concise developer notes. Score field accuracy\, prese
+ rvation of facts and invented causes. Keep the checker as the authority f
+ or status.\n\nIf work runs late\, do one ten-minute exercise. Log evidenc
+ e and stop.
+CLASS:PRIVATE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-practice-2027-01-07-20h45@local.invalid
+DTSTAMP:20261212T203100Z
+DTSTART:20270107T151500Z
+DTEND:20270107T160500Z
+SUMMARY:Studio 17 - Test a fresh batch
+DESCRIPTION:Have a peer or a separate chat vary five case groups using the
+  same rules. Label the expected outcomes independently before testing. Ti
+ me a comparable manual and tool-assisted run including review. Log all mi
+ sses\, even when the status looks right.\n\nIf work runs late\, do one te
+ n-minute exercise. Log evidence and stop.
+CLASS:PRIVATE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-practice-2027-01-08-20h45@local.invalid
+DTSTAMP:20261212T203100Z
+DTSTART:20270108T151500Z
+DTEND:20270108T160500Z
+SUMMARY:Studio 18 - Observe a user
+DESCRIPTION:Give someone outside the project the synthetic example and ins
+ tructions. Ask them to validate and retest without your coaching. Capture
+  their first stumbling point. If unavailable\, record a clean run yoursel
+ f and mark external feedback as pending.\n\nIf work runs late\, do one te
+ n-minute exercise. Log evidence and stop.
+CLASS:PRIVATE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-practice-2027-01-11-20h45@local.invalid
+DTSTAMP:20261212T203100Z
+DTSTART:20270111T151500Z
+DTEND:20270111T160500Z
+SUMMARY:Studio 19 - Defend the work
+DESCRIPTION:Fix the largest verified issue. Record a 90-second demo and pr
+ epare one interview answer covering the problem\, your specific change\, 
+ why you used explicit rules\, measured result and one remaining risk. Kee
+ p the demo private.\n\nIf work runs late\, do one ten-minute exercise. Lo
+ g evidence and stop.
+CLASS:PRIVATE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ms-practice-2027-01-12-20h45@local.invalid
+DTSTAMP:20261212T203100Z
+DTSTART:20270112T151500Z
+DTEND:20270112T160500Z
+SUMMARY:Studio 20 - Make the decision
+DESCRIPTION:Rerun tests and grade.py. Compare manual and assisted time\, f
+ alse passes and fresh-case findings. Find three suitable job descriptions
+  and record recurring gaps. Choose one next investment using the decision
+  guide below.\n\nIf work runs late\, do one ten-minute exercise. Log evid
+ ence and stop.
+CLASS:PRIVATE
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

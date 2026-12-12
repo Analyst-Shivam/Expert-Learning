@@ -1,0 +1,100 @@
+[
+  {
+    "id": "A1",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "id": "A2",
+    "status": "FAIL",
+    "issues": [
+      "results/wrong_type"
+    ]
+  },
+  {
+    "id": "A3",
+    "status": "REVIEW",
+    "issues": [
+      "sort/unexpected"
+    ]
+  },
+  {
+    "id": "B1",
+    "status": "FAIL",
+    "issues": [
+      "saved/wrong_type"
+    ]
+  },
+  {
+    "id": "B2",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "id": "B3",
+    "status": "FAIL",
+    "issues": [
+      "event_type/wrong_event"
+    ]
+  },
+  {
+    "id": "C1",
+    "status": "FAIL",
+    "issues": [
+      "team_size/wrong_type",
+      "channel/missing"
+    ]
+  },
+  {
+    "id": "C2",
+    "status": "REVIEW",
+    "issues": [
+      "invite_style/unexpected"
+    ]
+  },
+  {
+    "id": "C3",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "id": "D1",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "id": "D2",
+    "status": "FAIL",
+    "issues": [
+      "amount/wrong_type",
+      "currency/missing",
+      "curr/unexpected"
+    ]
+  },
+  {
+    "id": "D3",
+    "status": "FAIL",
+    "issues": [
+      "coupon/wrong_type"
+    ]
+  },
+  {
+    "id": "E1",
+    "status": "FAIL",
+    "issues": [
+      "refunded/wrong_type"
+    ]
+  },
+  {
+    "id": "E2",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "id": "E3",
+    "status": "REVIEW",
+    "issues": [
+      "experiment/unexpected"
+    ]
+  }
+]

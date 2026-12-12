@@ -1,0 +1,11 @@
+{
+  "event_type": "Slot Selected",
+  "event_properties": {
+    "player_count": "5",
+    "is_weekend": false,
+    "source": "search"
+  },
+  "user_properties": {
+    "venue_id": "V07"
+  }
+}
